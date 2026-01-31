@@ -1,3 +1,7 @@
+Project ID - IT23286450
+Test frame work - Playwright
+Languages - Javascript(node.js)
+
 # Playwright Automation Testing – Semester 1
 
 This repository contains an **end-to-end test automation project** developed using **Playwright**.  
@@ -39,7 +43,7 @@ npx playwright test --project=chromium
 **HTML Test Report**
 npx playwright show-report
 
-IT23286450
+
 
 
 
